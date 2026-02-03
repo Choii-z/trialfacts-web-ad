@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  background: #ffffff;
+  color: #333;
+}
+
+.page-title {
+  max-width: 1200px;
+  margin: 24px auto 0 auto;
+  padding: 0 24px;
+}
+
+h1 {
+  margin: 0 0 24px 0;
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+/* PAGE LAYOUT */
+.page {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  gap: 32px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+}
+
+.sidebar h3 {
+  margin-top: 0;
+}
+
+.contents {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contents li {
+  margin: 8px 0;
+}
+
+.contents a {
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 14px;
+}
+
+.next-steps {
+  margin-top: 32px;
+  padding: 16px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+
+.cta-button {
+  display: block;
+  margin-top: 16px;
+  padding: 14px;
+  text-align: center;
+  background: #e53935;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+/* MAIN CONTENT */
+.content {
+  flex: 1;
+}
+
+section {
+  margin-bottom: 48px;
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+/* FLOAT IMAGE */
+.about-image {
+  float: right;
+  width: 32%;
+  margin: 0 0 0 12px;
+  border-radius: 8px;
+}
+
+#about-study::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.research-centre {
+  text-decoration-line: underline;
+  font-weight: bold;
+}
+
+.contents li a {
+  text-decoration: none;
+  color: black;
+  display: block;
+  padding: 5px 0;
+  transition: color 0.2s;
+}
+
+.contents li a:hover {
+  color: #2e7d32;
+}
+
+.contents li a:active,
+.contents li a:focus {
+  color: #4caf50;
+  outline: none;
+}
+
+.HREC {
+  text-align: center;
+}
+
+.research-centre-img {
+  width: 32%;
+  margin: 4px 0 12px 0;
+  border-radius: 10px;
+  height: 100px;
+  overflow: hidden;
+}
